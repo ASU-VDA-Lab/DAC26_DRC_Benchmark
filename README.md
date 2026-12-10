@@ -352,3 +352,14 @@ Detection metrics (predicted DRV regions vs golden, geometry-based, Hopcroft-Kar
 | `F1` | harmonic mean |
 
 Match: polygon golden bbox needs overlap and area ratio in `[0.81, 1.21]`; edge golden bbox needs both endpoints inside the predicted bbox and predicted longest side `<= edge_length * 1.1`. Score JSON schema (per-key descriptions) lives in [`evaluator/README.md`](./evaluator/README.md).
+
+
+## Cite this work
+```
+@inproceedings{10.1145/3770743.3858389,
+author = {Wu, Bing-Yue and Ho, Chia-Tung and Yang, Haoyu and Chang, Chen-Chia and Akkur, Abhishek B and Khailany, Brucek and Chhabria, Vidya A.},
+title = {Special Research Session: Toward Agentic Solution for DRC Challenges in Digital VLSI Design},
+year = {2026},
+booktitle = {Proceedings of the 63rd ACM/IEEE Design Automation Conference}
+}
+```
